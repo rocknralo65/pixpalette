@@ -10,11 +10,12 @@
 <main>
 <p class="app"><img src="icon.png" alt="" width="56" height="56"> PixPalette: Paint by Numbers</p>
 <h1>Privacy Policy</h1>
-<p class="updated">Effective November 20, 2026</p>
+<p class="updated">Effective December 25, 2026</p>
 
 <p class="lead">PixPalette has no accounts, no ads and no tracking. Your pictures and paintings stay on your
-device. The only time a picture leaves your device is when you choose an AI style, and then only to
-make that one picture.</p>
+device. The only time a picture leaves your device is when you choose an AI style or print a small
+painting. It then goes to an outside AI service, Replicate, and only after the app has told you so and you
+have tapped Allow.</p>
 
 <h2>What stays on your device</h2>
 <ul>
@@ -23,21 +24,38 @@ make that one picture.</p>
   <li><strong>Camera and Photos.</strong> The app uses the camera or opens your photos only when you tap the
   button to add a picture, and only reads the picture you choose. Saving a finished painting to Photos
   adds that one image. You can change these permissions any time in Settings.</li>
-  <li><strong>Printing</strong> goes straight from your device to your printer using Apple's printing
-  system.</li>
+  <li><strong>Printing</strong> goes from your device to your printer using Apple's printing
+  system. If a finished painting is small, it is first sharpened for print on our server, the same way as an
+  AI style (see below).</li>
 </ul>
 
-<h2>When you use an AI style</h2>
-<p>AI styles (cartoon, oil painting and watercolor) are made on a server, not on your device. When you tap
-one:</p>
+<h2>AI styles and print sharpening: what is sent, and to whom</h2>
+<p>AI styles (cartoon, oil painting and watercolor) and print sharpening are made by an outside AI service, not
+on your device. Before the first picture is sent, the app shows what is sent and who receives it, and asks for
+your permission. If you say no, nothing is sent and the rest of the app still works.</p>
 <ul>
-  <li>A copy of that one picture, reduced to about 1,000 pixels across, is sent over an encrypted
-  connection to our server and then to <a href="https://replicate.com/privacy">Replicate</a>, the service
-  that runs the AI model. The styled picture comes back to your device.</li>
-  <li>We do not keep your picture or the result on our server. Replicate processes it under its own
-  privacy policy and, for this kind of request, deletes it automatically after a short time.</li>
-  <li>Please don't use AI styles on pictures you don't have the right to use.</li>
+  <li><strong>What we collect.</strong> A copy of the one picture you chose for an AI style (reduced to about 1,000
+  pixels across), or the small finished painting you are printing. It may show people, if your picture does. No
+  name, email or account goes with it.</li>
+  <li><strong>How we collect it.</strong> The app sends it over an encrypted connection when you tap a style or
+  Print, after you have given permission. It passes through our server, hosted by Cloudflare, to Replicate.</li>
+  <li><strong>What it is used for.</strong> Only to make the picture you asked for. We don't use it for
+  advertising, tracking or training AI, and we do not keep the picture or the result on our server.</li>
 </ul>
+<p><strong>Who receives it:</strong></p>
+<ul>
+  <li><strong>Replicate</strong> (<a href="https://replicate.com/privacy">privacy policy</a>) runs the AI. It
+  handles pictures on our behalf as a service provider, and states that it uses security measures to protect
+  personal information and does not sell it. Pictures and results sent the way our app sends them are deleted
+  from Replicate automatically, by default after one hour.</li>
+  <li><strong>Black Forest Labs</strong> (<a href="https://bfl.ai/legal/privacy-policy">privacy policy</a>) makes
+  the AI model used for the cartoon, oil and watercolor styles, and may receive the picture from Replicate in
+  order to run it. Its privacy policy covers how it handles pictures it receives, including any use to
+  improve its models. It is not involved in print sharpening.</li>
+</ul>
+<p><strong>Changing your mind.</strong> Open a new picture, tap Details under the AI styles, then Turn Off. No more
+pictures are sent unless you allow it again.</p>
+<p>Please don't use AI styles on pictures you don't have the right to use.</p>
 
 <h2>Free pictures and the subscription</h2>
 <ul>
@@ -68,10 +86,11 @@ address, as any website does. The ten pictures built into the app need no intern
 <h2>Our server</h2>
 <p>Our server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. Like any website
 host, Cloudflare may briefly record technical details such as internet addresses to keep the service secure.
-We don't use them to identify anyone.</p>
+We don't use them to identify anyone. To limit free print sharpening to a few a day, our server keeps a
+scrambled (one-way hashed) form of your internet address with a count, deleted automatically after two days.</p>
 
 <h2>Children</h2>
-<p>PixPalette is made to be enjoyed by all ages and contains no ads or links that lead out of the app. Buying
+<p>PixPalette is made to be enjoyed by all ages and contains no ads. The only links out of the app are to these policies. Buying
 the subscription happens through Apple, so families can use Apple's Ask to Buy and Screen Time controls. We
 don't knowingly collect personal information from anyone, including children. If you believe a child has
 sent us personal information, contact us and we will delete it.</p>
@@ -80,7 +99,7 @@ sent us personal information, contact us and we will delete it.</p>
 <ul>
   <li>Deleting the app deletes everything it stored on your device.</li>
   <li>You can turn off camera and Photos access in Settings.</li>
-  <li>Not using AI styles means no picture ever leaves your device.</li>
+  <li>If you don't use AI styles or print small paintings, no picture ever leaves your device.</li>
   <li>Manage or cancel your subscription in Settings → your name → Subscriptions.</li>
 </ul>
 
