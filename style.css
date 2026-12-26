@@ -12,3 +12,4 @@ h2 { font-size: 1.2em; margin: 2em 0 .4em; }
 a { color: var(--accent); }
 li { margin: .35em 0; }
 .footer { margin-top: 3em; color: var(--dim); }
+.store { display: inline-block; background: #b8391f; color: #fff; font-weight: 600; text-decoration: none; padding: 12px 20px; border-radius: 12px; }
